@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+tools/_work/
+.bake-profile/
+dawn-content.json
+qa/
+serve.log
+serve.err
+__pycache__/
+*.pyc

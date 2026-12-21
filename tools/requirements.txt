@@ -1,0 +1,6 @@
+pillow
+numpy
+scipy
+opencv-contrib-python-headless
+rembg
+onnxruntime

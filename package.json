@@ -1,0 +1,15 @@
+{
+  "name": "dawn-foods-website",
+  "version": "1.0.0",
+  "description": "Dawn Frozen Foods - horizontal-scroll marketing website",
+  "private": true,
+  "scripts": {
+    "start": "serve public -l 3001",
+    "dev": "serve public -l 3001 --no-clipboard",
+    "bake": "node tools/bake_owner.mjs",
+    "hashpass": "node tools/hash_pass.mjs"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
