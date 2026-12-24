@@ -61,30 +61,30 @@ const P=[
 {n:'Chicken<br>Nuggets',t:'Chicken Nuggets',c:0,r:'Nugget Range',img:'chicken-nuggets',pk:'Regular Pack',d:'A popular Dawn chicken favourite, quickly cooked with a light splash of oil or prepared in an air fryer. Ideal for meals, lunch boxes and party platters.',u:TIPS+' Cook with a light splash of oil or air fry until golden.'},
 {n:'Jungle Fun<br>Nuggets',t:'Jungle Fun Nuggets',c:0,r:'Nugget Range',img:'jungle-fun-nuggets',pk:'Kids Pack',d:'Animal-shaped chicken nuggets made for the kids\u2019 table. Mild, crisp and ready in minutes \u2014 a favourite in lunch boxes and after-school snacks.',u:TIPS+' Cook until crisp; serve with ketchup or a mild dip for children.'},
 {n:'Chicken Cheesy<br>Bites',t:'Chicken Cheesy Bites',c:0,r:'Nugget Range',img:'cheesy-bites',pk:'Regular Pack',d:'Golden breaded bites with a molten cheese centre \u2014 crisp outside, gooey inside. A guaranteed hit with kids and grown-ups alike.',u:TIPS+' Air fry until the coating is crisp and the cheese is fully melted.'},
-{n:'Chicken<br>Chatpatta',t:'Chicken Chatpatta',c:0,r:'Nugget Range',img:'chatpatta',pk:'Regular Pack',d:'A desi-spiced chicken snack with a real chatpatta kick \u2014 tangy, peppery and made for chai-time cravings.',u:TIPS+' Fry from frozen until crisp; serve with tamarind or green chutney.'},
+{n:'Chicken<br>Chatpatta',t:'Chicken Chatpatta',c:0,r:'Nugget Range',img:'chatpatta',pk:'750g \u00b7 32-33 pcs',d:'A desi-spiced chicken snack with a real chatpatta kick \u2014 tangy, peppery and made for chai-time cravings.',u:TIPS+' Fry from frozen until crisp; serve with tamarind or green chutney.'},
 {n:'Chicken Burger<br>Patties',t:'Chicken Burger Patties',c:0,r:'Patties Range',img:'burger-patties',pk:'Family Pack',d:'Royal-style chicken burger patties \u2014 quick to pan-fry or heat through for burgers, wraps and sliders any day of the week.',u:TIPS+' Pan fry or heat in a sandwich press; assemble with your favourite bun.'},
 {n:'Chicken<br>Fillet',t:'Chicken Fillet',c:0,r:'Patties Range',img:'chicken-fillet',pk:'Regular / Value',d:'Burger-house style chicken fillet, crisp on the outside and juicy within \u2014 the easy way to build a proper burger at home.',u:TIPS+' Use in burgers, wraps or salads; cook until the crumb is golden.'},
-{n:'Chicken Royal<br>Burger Patty',t:'Chicken Royal Burger Patty',c:0,r:'Patties Range',img:'royal-burger-patty',pk:'Family Pack',d:'Royal-style chicken burger patties with a regal seasoning blend \u2014 quick to pan-fry and made for hearty buns.',u:TIPS+' Pan fry or heat through in a sandwich press; serve in a toasted bun.'},
+{n:'Chicken Royal<br>Burger Patty',t:'Chicken Royal Burger Patty',c:0,r:'Patties Range',img:'royal-burger-patty',pk:'504g \u00b7 8 pcs',d:'Royal-style chicken burger patties with a regal seasoning blend \u2014 quick to pan-fry and made for hearty buns.',u:TIPS+' Pan fry or heat through in a sandwich press; serve in a toasted bun.'},
 {n:'Chicken Chapli<br>Kabab',t:'Chicken Chapli Kabab',c:0,r:'Patties Range',img:'chapli-kabab',pk:'Regular / Value / Family',d:'The desi classic shaped the Dawn way \u2014 spiced chicken chapli kababs that fry up crisp at the edges and stay soft in the middle.',u:TIPS+' Pan fry in a little oil, turning once, until heated through.'},
 {n:'Chicken Crispy<br>Fillet',t:'Chicken Crispy Fillet',c:0,r:'Patties Range',img:'crispy-fillet',pk:'Regular Pack',d:'Crispy on the outside and juicy chicken within \u2014 a burger-house style fillet you can cook at home with a light splash of oil.',u:TIPS+' Use in burgers, wraps or salads; cook until the crumb is golden.'},
 {n:'Chicken<br>Samosa',t:'Chicken Samosa',c:0,r:'Snack Range',img:'chicken-samosa',pk:'Value Pack \u00b7 32 pcs',d:'Crunchy pastry triangles packed with seasoned chicken \u2014 a crowd-pleasing snack for chai time, iftari and parties.',u:TIPS+' Bake or deep fry from frozen until the pastry is crisp.'},
-{n:'Chicken Tikka<br>Samosa',t:'Chicken Tikka Samosa',c:0,r:'Snack Range',img:'tikka-samosa',pk:'Value Pack \u00b7 30 pcs',d:'Samosas filled with smoky, marinated chicken tikka \u2014 a desi favourite dressed up for tea time and iftari.',u:TIPS+' Bake or deep fry from frozen until the pastry is crisp and golden.'},
-{n:'Chicken Fajita<br>Samosa',t:'Chicken Fajita Samosa',c:0,r:'Snack Range',img:'fajita-samosa',pk:'Value Pack \u00b7 30 pcs',d:'Crisp pastry parcels packed with chicken, peppers and fajita spice \u2014 a fiesta of flavour in every bite.',u:TIPS+' Bake or deep fry from frozen; serve with a cooling dip or salsa.'},
+{n:'Chicken Tikka<br>Samosa',t:'Chicken Tikka Samosa',c:0,r:'Snack Range',img:'tikka-samosa',pk:'360g \u00b7 24 pcs',d:'Samosas filled with smoky, marinated chicken tikka \u2014 a desi favourite dressed up for tea time and iftari.',u:TIPS+' Bake or deep fry from frozen until the pastry is crisp and golden.'},
+{n:'Chicken Fajita<br>Samosa',t:'Chicken Fajita Samosa',c:0,r:'Snack Range',img:'fajita-samosa',pk:'360g \u00b7 24 pcs',d:'Crisp pastry parcels packed with chicken, peppers and fajita spice \u2014 a fiesta of flavour in every bite.',u:TIPS+' Bake or deep fry from frozen; serve with a cooling dip or salsa.'},
 {n:'Chicken<br>Shots',t:'Chicken Shots',c:0,r:'Snack Range',img:'chicken-shots',pk:'Value / Regular / Family',d:'Bite-sized, crunchy chicken shots that are impossible to resist. Fry or air-fry from frozen for a quick snack, starter or sharing platter.',u:TIPS+' Deep fry or air fry until the coating is crisp and golden.'},
-{n:'Punjabi<br>Samosa',t:'Punjabi Samosa',c:0,r:'Snack Range',img:'punjabi-samosa',pk:'Party Pack \u00b7 30 pcs',d:'The classic Punjabi samosa \u2014 flaky pastry, spiced potato filling and that unmistakable street-food taste.',u:TIPS+' Deep fry or bake from frozen until crisp; serve hot with chutney.'},
+{n:'Punjabi<br>Samosa',t:'Punjabi Samosa',c:0,r:'Snack Range',img:'punjabi-samosa',pk:'Party Pack \u00b7 25 pcs',d:'The classic Punjabi samosa \u2014 flaky pastry, spiced potato filling and that unmistakable street-food taste.',u:TIPS+' Deep fry or bake from frozen until crisp; serve hot with chutney.'},
 {n:'Hash<br>Browns',t:'Hash Browns',c:0,r:'Snack Range',img:'hash-browns',pk:'500g \u00b7 10 pcs',d:'Golden shredded-potato hash browns that crisp up in minutes. Perfect for breakfast, brunch or as a side with any meal.',u:TIPS+' Bake or fry from frozen until crisp; drain and serve hot.'},
-{n:'Chicken<br>Spring Roll',t:'Chicken Spring Roll',c:0,r:'Snack Range',img:'spring-roll',pk:'Value Pack \u00b7 24 pcs',d:'Crunchy golden spring rolls filled with seasoned chicken and vegetables \u2014 ready in minutes from frozen.',u:TIPS+' Fry or air fry from frozen until the rolls are crisp and golden.'},
-{n:'Chicken<br>Tenders',t:'Chicken Tenders',c:0,r:'Snack Range',img:'chicken-tenders',pk:'Regular Pack \u00b7 12 pcs',d:'Tender strips of chicken in a light, crunchy crumb \u2014 a lunchbox favourite and the easiest snack to plate up.',u:TIPS+' Fry or air fry from frozen; serve with fries and your favourite dip.'},
+{n:'Chicken<br>Spring Roll',t:'Chicken Spring Roll',c:0,r:'Snack Range',img:'spring-roll',pk:'420g \u00b7 12 pcs',d:'Crunchy golden spring rolls filled with seasoned chicken and vegetables \u2014 ready in minutes from frozen.',u:TIPS+' Fry or air fry from frozen until the rolls are crisp and golden.'},
+{n:'Chicken<br>Tenders',t:'Chicken Tenders',c:0,r:'Snack Range',img:'chicken-tenders',pk:'500g \u00b7 10 pcs',d:'Tender strips of chicken in a light, crunchy crumb \u2014 a lunchbox favourite and the easiest snack to plate up.',u:TIPS+' Fry or air fry from frozen; serve with fries and your favourite dip.'},
 {n:'Aloo<br>Samosa',t:'Aloo Samosa',c:0,r:'Snack Range',img:'aloo-samosa',pk:'Party Pack \u00b7 30 pcs',d:'A tasty and crispy vegetable snack with a wide nutrient value, featuring spiced potato in a crisp pastry shell.',u:TIPS+' Bake or deep fry from frozen until crisp and golden.'},
-{n:'Plain<br>Paratha',t:'Plain Paratha',c:0,r:'Paratha Range',img:'plain-paratha',pk:'Regular Pack \u00b7 10 pcs',d:'Soft, layered frozen parathas that cook in minutes on a hot tawa \u2014 flaky, buttery and always a family favourite.',u:TIPS+' Cook from frozen on a hot griddle, pressing gently, until golden on both sides.'},
-{n:'Whole Wheat<br>Paratha',t:'Whole Wheat Paratha',c:0,r:'Paratha Range',img:'whole-wheat-paratha',pk:'Regular Pack \u00b7 10 pcs',d:'Wholesome whole wheat parathas with the same soft layers \u2014 a healthier everyday roti for the whole family.',u:TIPS+' Cook from frozen on a hot tawa until lightly browned on both sides.'},
-{n:'Aloo<br>Paratha',t:'Aloo Paratha',c:0,r:'Paratha Range',img:'aloo-paratha',pk:'Regular Pack \u00b7 10 pcs',d:'Stuffed with a spiced potato filling \u2014 a complete breakfast or meal on its own, straight from the freezer.',u:TIPS+' Cook from frozen on a hot tawa; serve with butter, yoghurt or pickle.'},
-{n:'Lacha<br>Paratha',t:'Lacha Paratha',c:0,r:'Paratha Range',img:'lacha-paratha',pk:'Regular Pack \u00b7 10 pcs',d:'Multi-layered lacha paratha that flakes apart beautifully \u2014 the perfect partner for curries and gravies.',u:TIPS+' Cook from frozen on a hot tawa until the layers crisp up; scrunch gently before serving.'},
-{n:'Chicken<br>Paratha',t:'Chicken Paratha',c:0,r:'Paratha Range',img:'chicken-paratha',pk:'Regular Pack \u00b7 10 pcs',d:'Paratha layered with savoury chicken filling \u2014 a filling, protein-rich roll-up for any time of day.',u:TIPS+' Cook from frozen on a hot tawa until heated through and golden.'},
-{n:'Whole Wheat<br>Chappati',t:'Whole Wheat Chappati',c:0,r:'Paratha Range',img:'whole-wheat-chappati',pk:'Regular Pack \u00b7 10 pcs',d:'Soft whole wheat chappatis that stay pliable after heating \u2014 an everyday staple made quick and convenient.',u:TIPS+' Heat from frozen on a hot tawa until soft and lightly puffed.'},
-{n:'Lahori<br>Kulcha',t:'Lahori Kulcha',c:0,r:'Paratha Range',img:'lahori-kulcha',pk:'Regular Pack \u00b7 6 pcs',d:'Pillowy Lahori kulcha with a soft centre and light char \u2014 a restaurant favourite ready at home in minutes.',u:TIPS+' Heat from frozen on a hot tawa or in the oven until warmed through.'},
-{n:'Fajita<br>Toppings',t:'Fajita Toppings',c:0,r:'Toppings',img:'fajita-toppings',pk:'Regular Pack \u00b7 200g',d:'A ready-to-use mix of seasoned fajita vegetables and spice \u2014 the finishing touch for pizzas, pastas and wraps.',u:TIPS+' Saut\u00e9 from frozen for two to three minutes; scatter over your favourite dish.'},
-{n:'Tikka<br>Toppings',t:'Tikka Toppings',c:0,r:'Toppings',img:'tikka-toppings',pk:'Regular Pack \u00b7 200g',d:'Smoky tikka-spiced topping blend that lifts pizzas, parathas and grilled dishes with minimal effort.',u:TIPS+' Saut\u00e9 briefly from frozen and spoon over pizzas, rice or breads.'},
+{n:'Plain<br>Paratha',t:'Plain Paratha',c:0,r:'Paratha Range',img:'plain-paratha',pk:'400g \u00b7 5 pcs',d:'Soft, layered frozen parathas that cook in minutes on a hot tawa \u2014 flaky, buttery and always a family favourite.',u:TIPS+' Cook from frozen on a hot griddle, pressing gently, until golden on both sides.'},
+{n:'Whole Wheat<br>Paratha',t:'Whole Wheat Paratha',c:0,r:'Paratha Range',img:'whole-wheat-paratha',pk:'400g \u00b7 4 pcs',d:'Wholesome whole wheat parathas with the same soft layers \u2014 a healthier everyday roti for the whole family.',u:TIPS+' Cook from frozen on a hot tawa until lightly browned on both sides.'},
+{n:'Aloo<br>Paratha',t:'Aloo Paratha',c:0,r:'Paratha Range',img:'aloo-paratha',pk:'3 pcs',d:'Stuffed with a spiced potato filling \u2014 a complete breakfast or meal on its own, straight from the freezer.',u:TIPS+' Cook from frozen on a hot tawa; serve with butter, yoghurt or pickle.'},
+{n:'Lacha<br>Paratha',t:'Lacha Paratha',c:0,r:'Paratha Range',img:'lacha-paratha',pk:'400g \u00b7 5 pcs',d:'Multi-layered lacha paratha that flakes apart beautifully \u2014 the perfect partner for curries and gravies.',u:TIPS+' Cook from frozen on a hot tawa until the layers crisp up; scrunch gently before serving.'},
+{n:'Chicken<br>Paratha',t:'Chicken Paratha',c:0,r:'Paratha Range',img:'chicken-paratha',pk:'3 pcs',d:'Paratha layered with savoury chicken filling \u2014 a filling, protein-rich roll-up for any time of day.',u:TIPS+' Cook from frozen on a hot tawa until heated through and golden.'},
+{n:'Whole Wheat<br>Chappati',t:'Whole Wheat Chappati',c:0,r:'Paratha Range',img:'whole-wheat-chappati',pk:'450g \u00b7 10 pcs',d:'Soft whole wheat chappatis that stay pliable after heating \u2014 an everyday staple made quick and convenient.',u:TIPS+' Heat from frozen on a hot tawa until soft and lightly puffed.'},
+{n:'Lahori<br>Kulcha',t:'Lahori Kulcha',c:0,r:'Paratha Range',img:'lahori-kulcha',pk:'425g \u00b7 5 pcs',d:'Pillowy Lahori kulcha with a soft centre and light char \u2014 a restaurant favourite ready at home in minutes.',u:TIPS+' Heat from frozen on a hot tawa or in the oven until warmed through.'},
+{n:'Fajita<br>Toppings',t:'Fajita Toppings',c:0,r:'Toppings',img:'fajita-toppings',pk:'500g',d:'A ready-to-use mix of seasoned fajita vegetables and spice \u2014 the finishing touch for pizzas, pastas and wraps.',u:TIPS+' Saut\u00e9 from frozen for two to three minutes; scatter over your favourite dish.'},
+{n:'Tikka<br>Toppings',t:'Tikka Toppings',c:0,r:'Toppings',img:'tikka-toppings',pk:'500g',d:'Smoky tikka-spiced topping blend that lifts pizzas, parathas and grilled dishes with minimal effort.',u:TIPS+' Saut\u00e9 briefly from frozen and spoon over pizzas, rice or breads.'},
 /* Ready to Eat */
 {n:'Chicken Seekh<br>Kabab',t:'Chicken Seekh Kabab \u00b7 Regular Pack',c:1,r:'Kabab Range',img:'seekh-regular',pk:'Regular Pack',d:'The culturally popular chicken seekh kabab \u2014 easy to cook with just a little time, a quick fix for a delicious meal.',u:TIPS+' Microwave, pan fry or grill until heated through.'},
 {n:'Chicken Seekh<br>Kabab',t:'Chicken Seekh Kabab \u00b7 Value Pack',c:1,r:'Kabab Range',img:'seekh-value',pk:'Value Pack',d:'The culturally popular chicken seekh kabab in a larger value pack \u2014 easy to cook with just a little time for a quick, delicious meal.',u:TIPS+' Microwave, pan fry or grill until heated through.'},
@@ -96,7 +96,7 @@ const P=[
 const CATS=['Ready to Cook','Ready to Eat'];
 /*owner-data-end*/
 const ART=[{a:0,cx:.187},{a:2,cx:.813}];
-P.forEach(d=>{const i=new Image();i.src='assets/images/packs/'+d.img+'.webp';const t=new Image();t.src='assets/images/packs/'+d.img+'-t.webp'});
+P.forEach(d=>{const i=new Image();i.src='assets/images/packs/'+d.img+'.webp?v=packs-2';const t=new Image();t.src='assets/images/packs/'+d.img+'-t.webp?v=packs-2'});
 
 /* Packs and food use independent SVG layers traced from the supplied clip. */
 const productArt=[
@@ -120,7 +120,7 @@ function productSVG(i){const art=productArt[i],layer=(part,source)=>`<g class="r
 const ek=document.getElementById('fx');
 const PK=ART.map((cfg,i)=>{
  const e=document.createElement('div');e.className='fk';e.dataset.pack=i;e.setAttribute('role','button');e.tabIndex=-1;
- e.innerHTML=productSVG(cfg.a)+`<img class="pack-detail" src="assets/images/packs/${P.find(p=>p.c===i).img}.webp" alt="" style="opacity:0">`;
+ e.innerHTML=productSVG(cfg.a)+`<img class="pack-detail" src="assets/images/packs/${P.find(p=>p.c===i).img}.webp?v=packs-2" alt="" style="opacity:0">`;
  ek.appendChild(e);
  const art=productArt[cfg.a];
  return{e,a:e.children[0],b:e.children[1],bag:e.querySelector('.reveal-bag'),foods:[e.querySelector('.reveal-left'),e.querySelector('.reveal-right')],cx:cfg.cx,art,i,ready:0};
@@ -174,7 +174,7 @@ function buildPreviews(){
  list.forEach(i=>{
   const d=P[i],b=document.createElement('button');
   b.type='button';b.dataset.selectPack=i;b.setAttribute('aria-label','View '+d.t);
-  b.innerHTML=`<img src="assets/images/packs/${d.img}-t.webp" alt=""><em>${d.pk}</em>`;
+  b.innerHTML=`<img src="assets/images/packs/${d.img}-t.webp?v=packs-2" alt=""><em>${d.pk}</em>`;
   previews.appendChild(b);
  });
  previews.querySelectorAll('button').forEach(b=>{
@@ -214,7 +214,7 @@ function pick(k,initial=false){
  document.querySelectorAll('#tabs button').forEach(s=>{const on=+s.dataset.k===cat;s.classList.toggle('on',on);s.setAttribute('aria-pressed',on)});
  previews.querySelectorAll('button').forEach(b=>{const on=+b.dataset.selectPack===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
  pweights.innerHTML=d.pk.split(/\s*[·\/]\s*/).filter(Boolean).map(w=>`<span class="o">${w}</span>`).join('');
- PK[cat].b.src='assets/images/packs/'+d.img+'.webp';
+ PK[cat].b.src='assets/images/packs/'+d.img+'.webp?v=packs-2';
  const longest=d.n.split('<br>').reduce((m,s)=>Math.max(m,s.length),0);
  word.style.fontSize=(longest>13?6.3:longest>11?7.2:8)+'vw';
  word.classList.add('sw');clearTimeout(pickTimer);
@@ -316,7 +316,7 @@ function rmRender(cat){
   '<div class="rm-group" role="group" aria-label="'+g.name+'">'+
   '<span class="rm-h">'+g.name+'</span>'+
   g.items.map(it=>'<button type="button" role="menuitem" class="rm-i" data-i="'+it.i+'">'+
-   '<img src="assets/images/packs/'+it.img+'-t.webp" alt="" loading="lazy">'+
+   '<img src="assets/images/packs/'+it.img+'-t.webp?v=packs-2" alt="" loading="lazy">'+
    '<span>'+it.name+'</span></button>').join('')+
   '</div>').join('');
 }

@@ -149,10 +149,20 @@ Handy rules while editing:
 
 ## Product images
 
-`tools/build_food_images.py` writes every pack shot to `public/assets/images/packs/` as a
-1200×1000 base plus a 360px `-t.webp` thumbnail. Products without a usable photo get a Dawn-red
-typographic tile (product name + “DAWN FOODS”) instead of a placeholder photo — swap the `.webp`
-in `packs/` and the site picks it up, no code change.
+`public/assets/images/packs/` holds the official pack shots for all 33 products: `<img>.webp`
+(cutout on transparent background, trimmed, longest side 1000px) plus an `<img>-t.webp`
+thumbnail (longest side 320px). The site references them with `?v=packs-2` — bump that suffix in
+`main.js` (5 places) whenever pack files are replaced.
+
+`tools/build_mockup_packs.py` builds the 17 pack shots that came from the official mockup folder:
+PNG cutouts are trimmed/resized as-is; white-background mockup sheets are keyed (outer white
+flood-filled to transparent, soft shadows kept as semi-transparent alpha) and saved as RGBA
+WebP (`python tools/build_mockup_packs.py "path/to/mockup" [slug ...]`, default mockup folder
+`D:\DAWN\mockup`). `tools/build_food_images.py` is the earlier builder that produced the
+1200×1000 catalogue tiles and photos — kept for reference.
+
+Swapping a pack is just replacing its two `.webp` files in `packs/` (and bumping `packs-N`);
+the product's pack-size label (`pk`) lives in `P=[…]` in `main.js`.
 
 ## Recipes
 
@@ -191,9 +201,9 @@ Note: `assets/images/products/nuggets-*.webp`, `kofta-*.webp` and `samosa.webp` 
 an earlier layout and are no longer referenced — safe to delete.
 
 After hand-editing `styles.css` or `main.js`, bump the `?v=` on its `<link>` / `<script>` tag in
-`index.html`, otherwise browsers keep serving the cached copy. (`?v=ranges-3` on both
-`styles.css` and `main.js`; the engagement videos deliberately stay on `?v=media-1` — `qa8.mjs`
-asserts it.)
+`index.html`, otherwise browsers keep serving the cached copy. (`?v=ranges-4` on `main.js`,
+`?v=ranges-3` on `styles.css`, `?v=packs-2` on pack images; the engagement videos deliberately
+stay on `?v=media-1` — `qa8.mjs` asserts it.)
 
 ## Python tools (optional)
 
@@ -201,4 +211,5 @@ asserts it.)
 pip install -r tools/requirements.txt          # also needs ffmpeg installed
 python tools/build_home_clips.py     "path/to/Opening frame"   # opening-frame reel + poster
 python tools/cut_about_nuggets.py    path/to/video.mp4
+python tools/build_mockup_packs.py   "path/to/mockup"          # official pack shots from mockups
 ```
