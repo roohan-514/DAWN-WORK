@@ -29,6 +29,7 @@ TRIM_ALPHA = 6
 # product img slug -> mockup file (relative to the mockup folder)
 MOCKUPS = {
     "chatpatta":            "nugget range/chatpatta-Nuggets-Pack.png",
+    "cheesy-bites":         "nugget range/cheesy-bites.png",
     "jungle-fun-nuggets":   "nugget range/jungle-funn-790g.png",
     "aloo-paratha":         "paratha range/Aloo-Paratha-3D.png",
     "chicken-paratha":      "paratha range/Chicken-Paratha..png",

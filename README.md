@@ -151,10 +151,10 @@ Handy rules while editing:
 
 `public/assets/images/packs/` holds the official pack shots for all 33 products: `<img>.webp`
 (cutout on transparent background, trimmed, longest side 1000px) plus an `<img>-t.webp`
-thumbnail (longest side 320px). The site references them with `?v=packs-2` — bump that suffix in
+thumbnail (longest side 320px). The site references them with `?v=packs-3` — bump that suffix in
 `main.js` (5 places) whenever pack files are replaced.
 
-`tools/build_mockup_packs.py` builds the 17 pack shots that came from the official mockup folder:
+`tools/build_mockup_packs.py` builds the 18 pack shots that came from the official mockups:
 PNG cutouts are trimmed/resized as-is; white-background mockup sheets are keyed (outer white
 flood-filled to transparent, soft shadows kept as semi-transparent alpha) and saved as RGBA
 WebP (`python tools/build_mockup_packs.py "path/to/mockup" [slug ...]`, default mockup folder
@@ -201,8 +201,8 @@ Note: `assets/images/products/nuggets-*.webp`, `kofta-*.webp` and `samosa.webp` 
 an earlier layout and are no longer referenced — safe to delete.
 
 After hand-editing `styles.css` or `main.js`, bump the `?v=` on its `<link>` / `<script>` tag in
-`index.html`, otherwise browsers keep serving the cached copy. (`?v=ranges-4` on `main.js`,
-`?v=ranges-3` on `styles.css`, `?v=packs-2` on pack images; the engagement videos deliberately
+`index.html`, otherwise browsers keep serving the cached copy. (`?v=ranges-5` on `main.js`,
+`?v=ranges-3` on `styles.css`, `?v=packs-3` on pack images; the engagement videos deliberately
 stay on `?v=media-1` — `qa8.mjs` asserts it.)
 
 ## Python tools (optional)

@@ -60,7 +60,7 @@ const P=[
 /* Ready to Cook */
 {n:'Chicken<br>Nuggets',t:'Chicken Nuggets',c:0,r:'Nugget Range',img:'chicken-nuggets',pk:'Regular Pack',d:'A popular Dawn chicken favourite, quickly cooked with a light splash of oil or prepared in an air fryer. Ideal for meals, lunch boxes and party platters.',u:TIPS+' Cook with a light splash of oil or air fry until golden.'},
 {n:'Jungle Fun<br>Nuggets',t:'Jungle Fun Nuggets',c:0,r:'Nugget Range',img:'jungle-fun-nuggets',pk:'Kids Pack',d:'Animal-shaped chicken nuggets made for the kids\u2019 table. Mild, crisp and ready in minutes \u2014 a favourite in lunch boxes and after-school snacks.',u:TIPS+' Cook until crisp; serve with ketchup or a mild dip for children.'},
-{n:'Chicken Cheesy<br>Bites',t:'Chicken Cheesy Bites',c:0,r:'Nugget Range',img:'cheesy-bites',pk:'Regular Pack',d:'Golden breaded bites with a molten cheese centre \u2014 crisp outside, gooey inside. A guaranteed hit with kids and grown-ups alike.',u:TIPS+' Air fry until the coating is crisp and the cheese is fully melted.'},
+{n:'Chicken Cheesy<br>Bites',t:'Chicken Cheesy Bites',c:0,r:'Nugget Range',img:'cheesy-bites',pk:'540g \u00b7 29 pcs',d:'Golden breaded bites with a molten cheese centre \u2014 crisp outside, gooey inside. A guaranteed hit with kids and grown-ups alike.',u:TIPS+' Air fry until the coating is crisp and the cheese is fully melted.'},
 {n:'Chicken<br>Chatpatta',t:'Chicken Chatpatta',c:0,r:'Nugget Range',img:'chatpatta',pk:'750g \u00b7 32-33 pcs',d:'A desi-spiced chicken snack with a real chatpatta kick \u2014 tangy, peppery and made for chai-time cravings.',u:TIPS+' Fry from frozen until crisp; serve with tamarind or green chutney.'},
 {n:'Chicken Burger<br>Patties',t:'Chicken Burger Patties',c:0,r:'Patties Range',img:'burger-patties',pk:'Family Pack',d:'Royal-style chicken burger patties \u2014 quick to pan-fry or heat through for burgers, wraps and sliders any day of the week.',u:TIPS+' Pan fry or heat in a sandwich press; assemble with your favourite bun.'},
 {n:'Chicken<br>Fillet',t:'Chicken Fillet',c:0,r:'Patties Range',img:'chicken-fillet',pk:'Regular / Value',d:'Burger-house style chicken fillet, crisp on the outside and juicy within \u2014 the easy way to build a proper burger at home.',u:TIPS+' Use in burgers, wraps or salads; cook until the crumb is golden.'},
@@ -96,7 +96,7 @@ const P=[
 const CATS=['Ready to Cook','Ready to Eat'];
 /*owner-data-end*/
 const ART=[{a:0,cx:.187},{a:2,cx:.813}];
-P.forEach(d=>{const i=new Image();i.src='assets/images/packs/'+d.img+'.webp?v=packs-2';const t=new Image();t.src='assets/images/packs/'+d.img+'-t.webp?v=packs-2'});
+P.forEach(d=>{const i=new Image();i.src='assets/images/packs/'+d.img+'.webp?v=packs-3';const t=new Image();t.src='assets/images/packs/'+d.img+'-t.webp?v=packs-3'});
 
 /* Packs and food use independent SVG layers traced from the supplied clip. */
 const productArt=[
@@ -120,7 +120,7 @@ function productSVG(i){const art=productArt[i],layer=(part,source)=>`<g class="r
 const ek=document.getElementById('fx');
 const PK=ART.map((cfg,i)=>{
  const e=document.createElement('div');e.className='fk';e.dataset.pack=i;e.setAttribute('role','button');e.tabIndex=-1;
- e.innerHTML=productSVG(cfg.a)+`<img class="pack-detail" src="assets/images/packs/${P.find(p=>p.c===i).img}.webp?v=packs-2" alt="" style="opacity:0">`;
+ e.innerHTML=productSVG(cfg.a)+`<img class="pack-detail" src="assets/images/packs/${P.find(p=>p.c===i).img}.webp?v=packs-3" alt="" style="opacity:0">`;
  ek.appendChild(e);
  const art=productArt[cfg.a];
  return{e,a:e.children[0],b:e.children[1],bag:e.querySelector('.reveal-bag'),foods:[e.querySelector('.reveal-left'),e.querySelector('.reveal-right')],cx:cfg.cx,art,i,ready:0};
@@ -174,7 +174,7 @@ function buildPreviews(){
  list.forEach(i=>{
   const d=P[i],b=document.createElement('button');
   b.type='button';b.dataset.selectPack=i;b.setAttribute('aria-label','View '+d.t);
-  b.innerHTML=`<img src="assets/images/packs/${d.img}-t.webp?v=packs-2" alt=""><em>${d.pk}</em>`;
+  b.innerHTML=`<img src="assets/images/packs/${d.img}-t.webp?v=packs-3" alt=""><em>${d.pk}</em>`;
   previews.appendChild(b);
  });
  previews.querySelectorAll('button').forEach(b=>{
@@ -214,7 +214,7 @@ function pick(k,initial=false){
  document.querySelectorAll('#tabs button').forEach(s=>{const on=+s.dataset.k===cat;s.classList.toggle('on',on);s.setAttribute('aria-pressed',on)});
  previews.querySelectorAll('button').forEach(b=>{const on=+b.dataset.selectPack===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
  pweights.innerHTML=d.pk.split(/\s*[·\/]\s*/).filter(Boolean).map(w=>`<span class="o">${w}</span>`).join('');
- PK[cat].b.src='assets/images/packs/'+d.img+'.webp?v=packs-2';
+ PK[cat].b.src='assets/images/packs/'+d.img+'.webp?v=packs-3';
  const longest=d.n.split('<br>').reduce((m,s)=>Math.max(m,s.length),0);
  word.style.fontSize=(longest>13?6.3:longest>11?7.2:8)+'vw';
  word.classList.add('sw');clearTimeout(pickTimer);
@@ -316,7 +316,7 @@ function rmRender(cat){
   '<div class="rm-group" role="group" aria-label="'+g.name+'">'+
   '<span class="rm-h">'+g.name+'</span>'+
   g.items.map(it=>'<button type="button" role="menuitem" class="rm-i" data-i="'+it.i+'">'+
-   '<img src="assets/images/packs/'+it.img+'-t.webp?v=packs-2" alt="" loading="lazy">'+
+   '<img src="assets/images/packs/'+it.img+'-t.webp?v=packs-3" alt="" loading="lazy">'+
    '<span>'+it.name+'</span></button>').join('')+
   '</div>').join('');
 }
